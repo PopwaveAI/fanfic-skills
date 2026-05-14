@@ -1,0 +1,23 @@
+# Fanfic Skills · Skill 映射配置
+# 用 `python3 sync_skills.py --skills` 同步到 ~/.workbuddy/skills/
+
+skills:
+  character-extractor:
+    name: character-extractor
+    description: 同人角色声线提取 V1.0 — 从原作素材提取角色DNA：声线锚+关系图谱+行为法则+OOC红线
+    path: skill-character-extractor/SKILL.md
+
+  fanfic-writer:
+    name: fanfic-writer
+    description: 同人短篇写作引擎 V1.0 — AO3参考调研→故事骨架→锚定检索→子Agent写作(3k-8k字)
+    path: skill-fanfic-writer/SKILL.md
+
+  fanfic-qc:
+    name: fanfic-qc
+    description: 同人短篇质检 V1.0 — 五维检测：感官张力/推拉感/冗余/节奏/结尾
+    path: skill-fanfic-qc/SKILL.md
+
+  fanfic-review:
+    name: fanfic-review
+    description: 同人短篇审稿 V1.0 — OOC扫描+读者视角+小红书/Lofter发布包
+    path: skill-fanfic-review/SKILL.md
