@@ -1,0 +1,40 @@
+# ==============================
+# 角色元数据 / Character Metadata
+# ==============================
+# 开新角色时，复制 _TEMPLATE/ 到 characters/新角色名，
+# 修改以下字段即可。
+
+character:
+  name: "角色名"                   # 角色名称（中文/英文）
+  name_en: "Character Name"       # 英文名/拼音
+  source_work: "原作名称"          # 出自哪部作品
+  source_type: "电影"              # 源类型：电影 / 乙女游戏 / 番剧 / 小说
+  source_subtype: ""               # 子类型（可选）：动画电影 / 真人电影 / VN / RPG / 轻小说 / 漫画等
+
+verification:
+  character_card_version: "v1.0"  # 角色卡版本
+  data_sufficiency: "不足"         # ✅充分 / ⚠️基本可用 / ❌不足
+  verified_by_pipeline: false      # 是否经过完整pipeline测试
+  last_updated: "2025-XX-XX"      # 最后更新日期
+
+data_sources:
+  # 列出该角色数据的来源
+  # 格式：- type: 来源类型 (script/game_chapter/card_story/wiki/subtitle/etc)
+  #        source: 具体来源描述
+  #        amount: 数据量
+  #        status: 已入库 / 待补充
+  - type: ""
+    source: ""
+    amount: ""
+    status: "待补充"
+
+files:
+  # 该角色文件夹下的文件清单（自动维护）
+  character_card: "character_card.md"
+  writer_extras: "writer_extras.md"
+  qc_extras: "qc_extras.md"        # 可选
+  review_extras: "review_extras.md" # 可选
+  corpus: ""                        # 语料库目录（可选）
+  output: ""                        # 产出目录（可选）
+
+notes: ""

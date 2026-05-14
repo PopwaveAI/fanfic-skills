@@ -1,0 +1,53 @@
+# ==============================
+# 角色元数据 / Character Metadata
+# ==============================
+
+character:
+  name: "齐司礼"
+  name_en: "Qisili"
+  source_work: "光与夜之恋"
+  source_type: "乙女游戏"
+  source_subtype: "国产乙女手游"
+
+verification:
+  character_card_version: "v1.0"
+  data_sufficiency: "充分"
+  verified_by_pipeline: true
+  pipeline_test: "雨夜烛光（~4000字）→ 烛火（~5500字）→ 质检审稿三轮迭代"
+  last_updated: "2025-05"
+
+data_sources:
+  - type: game_chapter
+    source: "知乎专栏 — 光与夜之恋主线1-18章剧情整理"
+    amount: "18章 / ~131K字符（其中第9-18章约56K字符）"
+    status: "已入库"
+  - type: game_chapter
+    source: "B站 BV17A411R72W — 主线1-8章剧情"
+    amount: "8章 / ~75K字符"
+    status: "已入库"
+  - type: card_story
+    source: "B站 26个卡面故事视频 — 字幕提取"
+    amount: "26段 / ~53K字符"
+    status: "已入库"
+  - type: wiki
+    source: "萌娘百科 — 齐司礼角色档案"
+    amount: "基础设定资料"
+    status: "已入库"
+  - type: profile
+    source: "知乎/社区 — 角色分析帖"
+    amount: "补充验证"
+    status: "已入库"
+
+files:
+  character_card: "character_card.md"
+  writer_extras: "writer_extras.md"
+  qc_extras: "qc_extras.md"
+  review_extras: "review_extras.md"
+  corpus: "corpus/"
+  output: "output/"
+
+notes: |
+  齐司礼是 pipeline 的第一个角色。
+  数据收集经历了多轮迭代（知乎专栏→B站→卡面故事），
+  最终语料库覆盖主线18章 + 26张卡面故事 + 角色档案。
+  总计语料 ~260K字符，是乙女游戏源类型的完整验证案例。

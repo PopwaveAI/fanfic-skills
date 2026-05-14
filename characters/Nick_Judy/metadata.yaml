@@ -1,0 +1,44 @@
+# ==============================
+# 角色元数据 / Character Metadata
+# ==============================
+
+character:
+  name: "Nick Wilde & Judy Hopps"
+  name_en: "Nick Wilde & Judy Hopps"
+  source_work: "Zootopia (疯狂动物城)"
+  source_type: "电影"
+  source_subtype: "动画电影"
+
+verification:
+  character_card_version: "v2.0"
+  data_sufficiency: "充分"
+  verified_by_pipeline: true
+  pipeline_test: "梁祝AU·化蝶（~6200字）"
+  last_updated: "2025-05"
+
+data_sources:
+  - type: script
+    source: "Script Slug — Zootopia 全片台词本 (PDF)"
+    amount: "110页 / 111,846字符"
+    details: "Nick 143句对话 / Judy 372句对话"
+    status: "已入库"
+  - type: wiki
+    source: "Zootopia Wiki — 角色档案"
+    amount: "基础设定资料"
+    status: "已入库"
+  - type: subtitle
+    source: "YouTube/B站 字幕提取"
+    amount: "补充验证"
+    status: "已入库"
+
+files:
+  character_card: "character_card.md"
+  writer_extras: "writer_extras.md"
+  corpus: ""
+  output: "output/"
+
+notes: |
+  Nick_Judy 是 pipeline 的第一个完整测试案例。
+  经历了一次重大修正（v1记忆提取 → v2全本台词本重建），
+  验证了"全本台词转录是电影源最低准入门槛"这一规则。
+  QC + OOC 已双通过 ✅
